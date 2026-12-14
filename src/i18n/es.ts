@@ -219,6 +219,7 @@ export const es: Dict = {
       companyRegistry: 'registro mercantil',
     },
     hints: {
+      usersearchAccess: "Investigación profesional de usuarios, correos y teléfonos con datos públicos y premium integrados. Introducir el identificador manualmente. Algunas búsquedas de usuarios no requieren cuenta; acceso completo con cuenta aprobada (18+); datos premium de pago.",
       pasteHandle: 'pega el alias en el campo',
       uploadPhoto: 'sube la foto manualmente',
       upload: 'subida manual',

@@ -219,6 +219,7 @@ export const pt: Dict = {
       companyRegistry: 'registo comercial',
     },
     hints: {
+      usersearchAccess: "Pesquisa profissional de nomes de usuário, emails e telefones com dados públicos e premium integrados. Inserir o identificador manualmente. Algumas buscas de usuários dispensam conta; acesso completo com conta aprovada (18+); dados premium pagos.",
       pasteHandle: 'cola o nome de utilizador no campo',
       uploadPhoto: 'envia a foto manualmente',
       upload: 'envio manual',

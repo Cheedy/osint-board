@@ -223,6 +223,7 @@ export const fr = {
       companyRegistry: 'registre des entreprises',
     },
     hints: {
+      usersearchAccess: "Recherche professionnelle de pseudonymes, emails et téléphones avec des données publiques et premium intégrées. Saisir manuellement la valeur. Certaines recherches de pseudonymes sont sans compte ; accès complet avec compte approuvé (18 ans et plus) ; données premium payantes.",
       pasteHandle: 'colle le pseudo dans le champ',
       uploadPhoto: 'upload manuel de la photo',
       upload: 'upload manuel',

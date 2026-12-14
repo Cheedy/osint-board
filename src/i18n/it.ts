@@ -219,6 +219,7 @@ export const it: Dict = {
       companyRegistry: 'registro imprese',
     },
     hints: {
+      usersearchAccess: "Ricerca professionale di nomi utente, email e telefoni con dati pubblici e premium integrati. Inserire manualmente il valore. Alcune ricerche di nomi utente non richiedono un account; accesso completo con account approvato (18+); dati premium a pagamento.",
       pasteHandle: 'incolla l’username nel campo',
       uploadPhoto: 'carica la foto manualmente',
       upload: 'caricamento manuale',
