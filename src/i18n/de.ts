@@ -219,6 +219,7 @@ export const de: Dict = {
       companyRegistry: 'Handelsregister',
     },
     hints: {
+      usersearchAccess: "Professionelle Recherche zu Nutzernamen, E-Mails und Telefonnummern mit integrierten öffentlichen und Premium-Daten. Kennung manuell eingeben. Einige Nutzernamensuchen ohne Konto; vollständiger Zugang mit genehmigtem Konto (ab 18); Premium-Daten kostenpflichtig.",
       pasteHandle: 'den Nutzernamen ins Feld einfügen',
       uploadPhoto: 'Foto manuell hochladen',
       upload: 'manueller Upload',
