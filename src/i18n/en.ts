@@ -219,6 +219,7 @@ export const en: Dict = {
       companyRegistry: 'company register',
     },
     hints: {
+      usersearchAccess: "Professional username, email and phone research with integrated public and premium data. Enter the identifier manually. Some username searches need no account; full access requires an approved account (18+); premium data is paid.",
       pasteHandle: 'paste the handle into the field',
       uploadPhoto: 'upload the photo manually',
       upload: 'manual upload',
