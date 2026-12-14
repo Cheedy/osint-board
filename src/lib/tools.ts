@@ -20,6 +20,7 @@ export const TOOLS: Tool[] = [
   { id: 'whatsmyname', name: 'WhatsMyName', category: 'username', url: 'https://whatsmyname.app/?q={{value}}', types: ['username', 'person'] },
   { id: 'instantusername', name: 'Instant Username', category: 'username', url: 'https://instantusername.com/#/{{value}}', types: ['username'] },
   { id: 'namechk', name: 'Namechk', category: 'username', url: 'https://namechk.com/', types: ['username'], hint: 'pasteHandle' },
+  { id: 'usersearch', name: 'UserSearch', category: 'username', url: 'https://usersearch.com/', types: ['username', 'email', 'phone'], hint: 'usersearchAccess' },
   { id: 'sherlock', name: 'Sherlock', variant: 'cli', category: 'username', cmd: 'sherlock {{value}}', types: ['username'] },
   { id: 'maigret', name: 'Maigret', variant: 'cli', category: 'username', cmd: 'maigret {{value}}', types: ['username'] },
 
